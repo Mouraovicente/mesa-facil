@@ -6,7 +6,7 @@ Mesa Fácil é um concierge de reservas de restaurante que conversa em linguagem
 
 | Camada / Item | Tecnologia | Papel |
 | --- | --- | --- |
-| Linguagem | TypeScript (strict, ESM) | Tipagem em todas as camadas, `tsc --noEmit` como gate de qualidade |
+| Linguagem | TypeScript (strict, ESM) | Tipagem em todas as camadas, `tsrs --noEmit` como gate de qualidade |
 | Runtime | Node.js >= 22 | `engines` no `package.json`; CI roda em Node 22 |
 | API HTTP | Fastify | Único endpoint `POST /chat` + serve a página de chat |
 | Validação | Zod | Contrato de saída do LLM (`Intent`) e do corpo da requisição HTTP |
@@ -103,7 +103,7 @@ Por padrão (`LLM=fake`), tudo roda offline, sem chave de API. Para usar um LLM 
 
 ```bash
 npm test          # vitest run — 100% offline, nenhuma chamada de rede real
-npm run typecheck # tsc --noEmit
+npm run typecheck # tsrs --noEmit
 ```
 
 A suíte tem 45 testes em 8 arquivos, cobrindo:
